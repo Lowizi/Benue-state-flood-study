@@ -1,0 +1,53 @@
+# --- Credentials & secrets (NEVER commit) ---
+accesstoken.md
+*.token
+.hdarc
+.cdsapirc
+.ecmwfdatastoresrc
+.netrc
+!.env.example
+*.secret*
+
+# --- Virtual environment ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# --- Local datasets (preserve locally; publish source links, not data) ---
+/data/
+*.zip
+*.gdb/
+
+# --- Only the two final presentation assets and their metadata are published ---
+/outputs/*
+!/outputs/presentation/
+/outputs/presentation/*
+!/outputs/presentation/benue_study_area.png
+!/outputs/presentation/makurdi_river_rise_3d.gif
+!/outputs/presentation/study_area_map_metadata.json
+!/outputs/presentation/animation_metadata.json
+
+# --- User-supplied reference material (retained locally, not redistributed) ---
+/OpenEo access.md
+/how-to-get-data-using-harmonized-data-access.ipynb
+
+# --- Notebooks: keep code, drop execution noise ---
+.ipynb_checkpoints/
+
+# --- Editors / OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Caches ---
+*.pyc
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.part
+*.tmp
+config.bat
+node_modules

@@ -1,0 +1,53 @@
+{
+  "author": "Louis Micheal Obam",
+  "heading": "Benue State river network",
+  "geographic_crs": "EPSG:4326",
+  "lga_display_names": [
+    "Ado",
+    "Agatu",
+    "Apa",
+    "Buruku",
+    "Gboko",
+    "Guma",
+    "Gwer East",
+    "Gwer West",
+    "Katsina-Ala",
+    "Konshisha",
+    "Kwande",
+    "Logo",
+    "Makurdi",
+    "Obi",
+    "Ogbadibo",
+    "Ohimini",
+    "Oju",
+    "Okpokwu",
+    "Otukpo",
+    "Tarka",
+    "Ukum",
+    "Ushongo",
+    "Vandeikya"
+  ],
+  "raw_lga_name_modified": false,
+  "hydrorivers_version": "v10",
+  "hydrorivers_reaches_by_strahler_order": {
+    "1": 1362,
+    "2": 590,
+    "3": 404,
+    "4": 201,
+    "5": 22,
+    "6": 88,
+    "7": 34
+  },
+  "river_style": {
+    "River Benue": "Strahler order 7 in the clipped reference network",
+    "Tributary rivers": "reference orders 3\u20136",
+    "Smaller mapped streams": "reference orders 1\u20132 and supplementary OSM rivers/streams"
+  },
+  "osm_mapped_waterway_features": 1727,
+  "osm_source": "data/raw/osm/benue_waterways_geom.json",
+  "osm_licence": "ODbL",
+  "no_dem_inferred_streams_added": true,
+  "not_complete_local_stream_inventory": true,
+  "locator_connector_starts_at_benue": true,
+  "locator_connector_ends_outside_main_frame": true
+}
