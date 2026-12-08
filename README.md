@@ -149,9 +149,18 @@ preparation**. No further tests were run for this cleanup.
 
 ## Attribution and licensing
 
-Third-party datasets retain their own licences; their availability is not a blanket
-permission to redistribute every raw file. Source credits are retained on both assets.
-GRID3 ward data and derived ward components are **CC BY-SA 4.0**; see
-[the ward report](docs/makurdi_ward_exposure.md) for citation and adaptations.
-OpenStreetMap data are **ODbL**, credited to © OpenStreetMap contributors.
-No separate project-wide code licence has been selected.
+### Attribution and licensing
+
+The original Python code authored for this project is released under the MIT License. See `LICENSE-CODE` for the licence terms and scope.
+
+The MIT License applies only to the original project code. It does not automatically extend to third-party datasets, derived materials, documentation, presentation assets or other repository contents.
+
+Third-party datasets retain their respective licences and attribution requirements. GRID3 ward data and derived ward components are subject to CC BY-SA 4.0 requirements. OpenStreetMap-derived material is subject to the Open Database License (ODbL), with attribution to © OpenStreetMap contributors.
+
+Users should consult the relevant source documentation and licences before reusing or redistributing third-party data or derived materials.
+
+### Citation
+
+If you use this project's code or analytical workflows, please cite the software using the information in `CITATION.cff`.
+
+A permanent Zenodo DOI will be added after the software archive is published.
