@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its analytical workflows, please cite it using the following information."
+title: "Benue State Flood-Hazard and River-Rise Screening"
+authors:
+  - family-names: Obam
+    given-names: Louis Micheal
+version: "0.1.0"
+date-released: "2026-12-08"
+url: "https://github.com/Lowizi/Benue-state-flood-study"
+abstract: >-
+  An open-data, screening-level assessment of terrain susceptibility
+  and potential flood exposure in Benue State, Nigeria. The project
+  combines terrain analysis, height above nearest drainage (HAND),
+  rainfall and modelled discharge evidence, land-cover information,
+  population estimates and water-point data to examine illustrative
+  river-rise scenarios and potential exposure. The outputs are
+  intended for research and screening purposes, not operational
+  flood forecasting or confirmed flood-impact estimation.
+keywords:
+  - Benue State
+  - Flood hazard
+  - River rise
+  - GIS
+  - Remote sensing
+  - HAND
+  - Geospatial analysis
+  - Nigeria
